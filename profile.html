@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="profile.html">Profile</a>
+  <a href="about.html">About</a>
+  <button onclick="logout()">Logout</button>
+</nav>
+
+<h1>My Profile</h1>
+
+<img id="profilePic" width="120">
+
+<input id="name" placeholder="Your Name">
+<textarea id="bio" placeholder="Bio"></textarea>
+<input type="file" id="imageUpload">
+
+<button onclick="saveProfile()">Save</button>
+
+<h2>All Users</h2>
+<div id="userList"></div>
+
+<!-- Modal for viewing other users' profiles -->
+<div id="profileModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; 
+    background:rgba(0,0,0,0.5); display:flex; justify-content:center; align-items:center;">
+  <div style="background:white; padding:20px; border-radius:10px; width:300px; text-align:center; position:relative;">
+    <span id="closeModal" style="position:absolute; top:5px; right:10px; cursor:pointer; font-weight:bold;">X</span>
+    <img id="modalPic" width="100" style="border-radius:50%; margin-bottom:10px;">
+    <h3 id="modalName"></h3>
+    <p id="modalBio"></p>
+  </div>
+</div>
+
+<script src="profile.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>

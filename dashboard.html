@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="profile.html">Profile</a>
+  <a href="about.html">About</a>
+  <a id="adminLink" href="admin.html">Admin Panel</a>
+  <button onclick="logout()">Logout</button>
+</nav>
+
+<h1>Announcements</h1>
+
+<!-- Admin post area -->
+<div id="adminPost"></div>
+
+<!-- Search bar for announcements -->
+<input type="text" id="announcementSearch" placeholder="Search announcements by title or message" onkeyup="searchAnnouncements()">
+
+<!-- Announcements container -->
+<div id="announcementList"></div>
+
+<script src="dashboard.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>

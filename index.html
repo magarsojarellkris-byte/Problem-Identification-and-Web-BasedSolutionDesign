@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TeamNotify Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>TeamNotify</h1>
+
+  <div class="loginBox">
+    <input id="email" type="email" placeholder="Email" required>
+    <input id="password" type="password" placeholder="Password" required>
+
+    <label>
+      <input type="checkbox" onclick="showPassword()"> Show Password
+    </label>
+
+    <button onclick="login()">Login</button>
+
+    <p style="margin-top:10px; font-size:14px;">
+      <strong>Admin credentials:</strong><br>
+      Email: admin@school.edu.ph<br>
+      Password: admin123
+    </p>
+  </div>
+
+  <!-- JS -->
+  <script src="init.js"></script>
+  <script src="auth.js"></script>
+
+</body>
+</html>

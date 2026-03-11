@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="profile.html">Profile</a>
+  <a href="about.html">About</a>
+  <a href="admin.html">Admin Panel</a>
+  <button onclick="logout()">Logout</button>
+</nav>
+
+<h1>Manage User Accounts</h1>
+
+<input id="studentName" placeholder="Name">
+<input id="studentEmail" placeholder="Email">
+<input id="studentPassword" placeholder="Password">
+
+<!-- Dropdown to select role -->
+<select id="studentRole">
+  <option value="student">Student</option>
+  <option value="admin">Admin</option>
+</select>
+
+<button onclick="createStudent()">Create User</button>
+
+<h2>Search Users</h2>
+<input type="text" id="userSearch" placeholder="Search by name or email" onkeyup="searchUsers()">
+
+<h2>All Users</h2>
+<div id="userList"></div>
+
+<script src="admin.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>
